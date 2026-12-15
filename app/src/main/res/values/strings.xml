@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AnkiDroid Review Widget</string>
+    <string name="widget_name">Anki Review</string>
+    <string name="widget_description">Review AnkiDroid flashcards and grade Pass/Fail directly from your home screen.</string>
+</resources>
